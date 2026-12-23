@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+out/
+*.apk
+*.deb
+*.jks
+android/jni/
+desktop/test/shots/
